@@ -1,0 +1,1 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion><parent><groupId>com.xiaofu</groupId><artifactId>xiaofu-mall</artifactId><version>1.0.0</version></parent><artifactId>xiaofu-pojo</artifactId><dependencies><dependency><groupId>com.xiaofu</groupId><artifactId>xiaofu-common</artifactId></dependency></dependencies></project>

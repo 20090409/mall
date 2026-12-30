@@ -1,0 +1,391 @@
+{
+  "schools": [
+    {
+      "id": "s01",
+      "name": "赤峰二中国际实验学校",
+      "region": "赤峰",
+      "note": "首所资料学校，商品和价格已导入为草稿。",
+      "sortOrder": 1,
+      "enabled": true,
+      "demo": false
+    },
+    {
+      "id": "s02",
+      "name": "示例学校 A",
+      "region": "演示",
+      "note": "用于演示多校结构，暂无商品资料。",
+      "sortOrder": 2,
+      "enabled": true,
+      "demo": true
+    }
+  ],
+  "products": [
+    {
+      "id": "p01",
+      "schoolId": "s01",
+      "name": "小学秋季上衣",
+      "category": "上衣",
+      "stage": "小学",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p01-1.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 80,
+      "largePrice": 85,
+      "skus": []
+    },
+    {
+      "id": "p02",
+      "schoolId": "s01",
+      "name": "中学秋季上衣",
+      "category": "上衣",
+      "stage": "中学",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p02-1.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 85,
+      "largePrice": 85,
+      "skus": []
+    },
+    {
+      "id": "p03",
+      "schoolId": "s01",
+      "name": "秋季裤子",
+      "category": "裤装",
+      "stage": "待确认",
+      "part": "bottom",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p03-1.jpg",
+        "/uploads/p03-2.jpg",
+        "/uploads/p03-3.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 50,
+      "largePrice": 55,
+      "skus": []
+    },
+    {
+      "id": "p04",
+      "schoolId": "s01",
+      "name": "纯棉半袖",
+      "category": "上衣",
+      "stage": "待确认",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 50,
+      "largePrice": 50,
+      "skus": []
+    },
+    {
+      "id": "p05",
+      "schoolId": "s01",
+      "name": "锦纶冰丝半袖",
+      "category": "上衣",
+      "stage": "待确认",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 50,
+      "largePrice": 50,
+      "skus": []
+    },
+    {
+      "id": "p06",
+      "schoolId": "s01",
+      "name": "珠地冰丝半袖",
+      "category": "上衣",
+      "stage": "待确认",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 50,
+      "largePrice": 50,
+      "skus": []
+    },
+    {
+      "id": "p07",
+      "schoolId": "s01",
+      "name": "纯棉长袖",
+      "category": "上衣",
+      "stage": "待确认",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 55,
+      "largePrice": 60,
+      "skus": []
+    },
+    {
+      "id": "p08",
+      "schoolId": "s01",
+      "name": "加厚纯棉长袖",
+      "category": "上衣",
+      "stage": "待确认",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 60,
+      "largePrice": 65,
+      "skus": []
+    },
+    {
+      "id": "p09",
+      "schoolId": "s01",
+      "name": "冲锋衣",
+      "category": "外套与内胆",
+      "stage": "待确认",
+      "part": "outer",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p09-1.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 190,
+      "largePrice": 200,
+      "skus": []
+    },
+    {
+      "id": "p10",
+      "schoolId": "s01",
+      "name": "棉内胆",
+      "category": "外套与内胆",
+      "stage": "待确认",
+      "part": "outer",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p10-1.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 80,
+      "largePrice": 80,
+      "skus": []
+    },
+    {
+      "id": "p11",
+      "schoolId": "s01",
+      "name": "羽绒内胆",
+      "category": "外套与内胆",
+      "stage": "待确认",
+      "part": "outer",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p11-1.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 190,
+      "largePrice": 190,
+      "skus": [
+        {
+          "id": "p11-130",
+          "size": "130",
+          "price": 190,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-135",
+          "size": "135",
+          "price": 190,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-140",
+          "size": "140",
+          "price": 200,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-145",
+          "size": "145",
+          "price": 200,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-150",
+          "size": "150",
+          "price": 210,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-155",
+          "size": "155",
+          "price": 210,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-160",
+          "size": "160",
+          "price": 220,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-165",
+          "size": "165",
+          "price": 220,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-170",
+          "size": "170",
+          "price": 230,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-175",
+          "size": "175",
+          "price": 230,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-180",
+          "size": "180",
+          "price": 240,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-185",
+          "size": "185",
+          "price": 240,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-190",
+          "size": "190",
+          "price": 250,
+          "stockStatus": "缺货",
+          "enabled": false
+        },
+        {
+          "id": "p11-195",
+          "size": "195",
+          "price": 250,
+          "stockStatus": "缺货",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "schoolId": "s01",
+      "name": "小学加绒上衣",
+      "category": "上衣",
+      "stage": "小学",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 100,
+      "largePrice": 110,
+      "skus": []
+    },
+    {
+      "id": "p13",
+      "schoolId": "s01",
+      "name": "初中加绒上衣",
+      "category": "上衣",
+      "stage": "初中",
+      "part": "top",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 110,
+      "largePrice": 110,
+      "skus": []
+    },
+    {
+      "id": "p14",
+      "schoolId": "s01",
+      "name": "加绒裤",
+      "category": "裤装",
+      "stage": "待确认",
+      "part": "bottom",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 80,
+      "largePrice": 85,
+      "skus": []
+    },
+    {
+      "id": "p15",
+      "schoolId": "s01",
+      "name": "夏季短裤",
+      "category": "裤装",
+      "stage": "待确认",
+      "part": "bottom",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p15-1.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 50,
+      "largePrice": 55,
+      "skus": []
+    },
+    {
+      "id": "p16",
+      "schoolId": "s01",
+      "name": "加厚加长棉服",
+      "category": "外套与内胆",
+      "stage": "待确认",
+      "part": "outer",
+      "description": "由现有价格资料导入，实际可售尺码、库存及适用学段须在后台核对后上架。",
+      "imageUrls": [
+        "/uploads/p16-1.jpg"
+      ],
+      "saleStatus": "DRAFT",
+      "sizeConfirmed": false,
+      "smallPrice": 160,
+      "largePrice": 170,
+      "skus": []
+    }
+  ],
+  "bundles": [
+    {
+      "id": "b01",
+      "schoolId": "s01",
+      "name": "秋季上下装搭配",
+      "topProductId": "p01",
+      "bottomProductId": "p03",
+      "enabled": false
+    }
+  ]
+}

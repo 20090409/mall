@@ -1,0 +1,11 @@
+{
+  "name": "校服商城",
+  "appid": "",
+  "description": "多学校校服商城",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "vueVersion": "3",
+  "h5": { "title": "校服商城", "router": { "mode": "hash", "base": "/shop/" } },
+  "mp-weixin": { "appid": "", "setting": { "urlCheck": true }, "usingComponents": true }
+}

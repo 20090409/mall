@@ -1,0 +1,218 @@
+/* The WeChat build maps these scoped selectors to .mall-* classes. */
+page,
+uni-page-body {
+  height: 100%;
+  background: #e9eff6;
+}
+#xiaofu-customer {
+  --ink: #142944;
+  --primary: #1059be;
+  --sky: #e1f1ff;
+  --surface: #fff;
+  --tint: #f5f8fc;
+  --line: #e5ebf2;
+  --border: #ccd7e5;
+  --muted: #5e7189;
+  --price: #c73e1b;
+  --teal: #007f75;
+  --amber: #ad6300;
+  --gutter: 18px;
+  --safe: env(safe-area-inset-bottom, 0px);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 430px;
+  height: 100vh;
+  height: 100dvh;
+  font:
+    15px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    "Microsoft YaHei",
+    "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: var(--surface);
+  font-variant-numeric: tabular-nums;
+}
+#xiaofu-customer .mall-node {
+  box-sizing: border-box;
+  min-width: 0;
+}
+#xiaofu-customer .mall-view,
+#xiaofu-customer .mall-text {
+  overflow-wrap: anywhere;
+}
+#xiaofu-customer .mall-image {
+  display: block;
+  flex-shrink: 0;
+}
+#xiaofu-customer .mall-input,
+#xiaofu-customer .mall-textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: white;
+}
+#xiaofu-customer .mall-input {
+  height: 44px;
+}
+#xiaofu-customer .mall-textarea {
+  height: 106px;
+  padding: 12px;
+  line-height: 1.6;
+}
+#xiaofu-customer .mall-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  line-height: 1.45;
+  font-size: 15px;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+#xiaofu-customer .mall-button::after {
+  border: 0;
+}
+#xiaofu-customer .mall-button[disabled] {
+  opacity: 0.52;
+  color: inherit;
+}
+#xiaofu-customer .mall-button:active {
+  opacity: 0.8;
+}
+#xiaofu-customer .mall-button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+#xiaofu-customer .topbar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  min-height: 54px;
+  padding: 6px var(--gutter);
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+#xiaofu-customer .sky-header {
+  background: var(--sky);
+  border-color: transparent;
+}
+#xiaofu-customer .page-title {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 21px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+#xiaofu-customer .back-button {
+  width: 44px;
+  margin-left: -13px;
+  flex: none;
+}
+#xiaofu-customer .header-icon {
+  width: 23px;
+  height: 23px;
+}
+#xiaofu-customer .view-content,
+#xiaofu-customer .catalog-view,
+#xiaofu-customer .detail-view,
+#xiaofu-customer .cart-view {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+#xiaofu-customer .page-scroll,
+#xiaofu-customer .detail-scroll {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+}
+#xiaofu-customer .page-pad {
+  padding: 18px var(--gutter) calc(24px + var(--safe));
+}
+#xiaofu-customer .bottom-nav {
+  display: flex;
+  flex-shrink: 0;
+  padding: 5px 0 calc(5px + var(--safe));
+  border-top: 1px solid var(--line);
+  background: white;
+  z-index: 5;
+}
+#xiaofu-customer .tab-button {
+  flex: 1;
+  min-height: 54px;
+  flex-direction: column;
+  gap: 3px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+#xiaofu-customer .tab-button.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+#xiaofu-customer .nav-icon-wrap {
+  position: relative;
+}
+#xiaofu-customer .nav-icon {
+  width: 25px;
+  height: 25px;
+}
+#xiaofu-customer .cart-badge {
+  position: absolute;
+  left: 64%;
+  top: -5px;
+  min-width: 17px;
+  line-height: 16px;
+  padding: 0 4px;
+  text-align: center;
+  white-space: nowrap;
+  border-radius: 14px;
+  background: var(--price);
+  border: 1px solid white;
+  color: white;
+  font-size: 11px;
+}
+@media (min-width: 600px) {
+  #xiaofu-customer {
+    height: calc(100vh - 40px);
+    height: min(860px, calc(100dvh - 40px));
+    margin: 20px auto;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+  }
+}
+@media (max-width: 350px) {
+  #xiaofu-customer {
+    --gutter: 13px;
+  }
+  #xiaofu-customer .page-title {
+    font-size: 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #xiaofu-customer * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

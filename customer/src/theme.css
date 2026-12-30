@@ -1,0 +1,273 @@
+/* Common actions, fields, selection and purchase controls. */
+#xiaofu-customer .grow {
+  flex: 1;
+  min-width: 0;
+}
+#xiaofu-customer .full {
+  width: 100%;
+}
+#xiaofu-customer .spacer {
+  margin-top: 20px;
+}
+#xiaofu-customer .muted {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+#xiaofu-customer .section-title,
+#xiaofu-customer .field-label {
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+#xiaofu-customer .price {
+  font-size: 21px;
+  color: var(--price);
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+#xiaofu-customer .price-suffix {
+  font-size: 13px;
+  margin-left: 2px;
+}
+#xiaofu-customer .danger,
+#xiaofu-customer .muted.danger {
+  color: var(--price);
+}
+#xiaofu-customer .primary,
+#xiaofu-customer .outline {
+  min-height: 48px;
+  padding: 8px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+#xiaofu-customer .primary,
+#xiaofu-customer .primary[disabled] {
+  background: var(--primary);
+  color: #fff;
+}
+#xiaofu-customer .outline {
+  background: white;
+  border: 1px solid var(--border);
+  font-weight: 500;
+}
+#xiaofu-customer .small {
+  min-height: 44px;
+  padding: 6px 13px;
+  font-size: 14px;
+}
+#xiaofu-customer .link-button,
+#xiaofu-customer .text-link {
+  color: var(--primary);
+  font-size: 14px;
+}
+#xiaofu-customer .menu-icon {
+  width: 24px;
+  height: 24px;
+}
+#xiaofu-customer .menu-chevron,
+#xiaofu-customer .arrow,
+#xiaofu-customer .switch-chevron {
+  width: 16px;
+  height: 16px;
+}
+#xiaofu-customer .form-field {
+  margin-bottom: 20px;
+}
+#xiaofu-customer .field-label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 16px;
+}
+#xiaofu-customer .form-field .mall-input,
+#xiaofu-customer .form-field .mall-textarea,
+#xiaofu-customer .select-control {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0 12px;
+  min-height: 48px;
+}
+#xiaofu-customer .form-field .mall-textarea {
+  padding: 10px 12px;
+}
+#xiaofu-customer .form-field .muted {
+  display: block;
+  font-size: 13px;
+  margin-top: 8px;
+}
+#xiaofu-customer .select-control {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+}
+#xiaofu-customer .option-row {
+  display: flex;
+  gap: 12px;
+}
+#xiaofu-customer .option-row .mall-button {
+  flex: 1;
+  min-height: 48px;
+  padding: 8px;
+}
+#xiaofu-customer .size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+#xiaofu-customer .size-option {
+  flex: 0 0 calc((100% - 20px) / 3);
+  min-height: 62px;
+  flex-direction: column;
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 3px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+}
+#xiaofu-customer .size-stock {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+#xiaofu-customer .size-option[disabled] {
+  color: var(--muted);
+  background: #eff2f5;
+  border-color: #eff2f5;
+}
+#xiaofu-customer .chosen,
+#xiaofu-customer .chosen .size-stock {
+  color: var(--primary);
+  font-weight: 600;
+}
+#xiaofu-customer .chosen {
+  background: var(--sky);
+  border-color: var(--primary);
+}
+#xiaofu-customer .stepper {
+  display: flex;
+  align-items: center;
+  flex: none;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: white;
+  overflow: hidden;
+}
+#xiaofu-customer .stepper .mall-button {
+  width: 44px;
+  min-height: 44px;
+  font-size: 19px;
+}
+#xiaofu-customer .stepper .mall-input,
+#xiaofu-customer .stepper .mall-text {
+  width: 46px;
+  line-height: 32px;
+  text-align: center;
+  border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  font-size: 16px;
+}
+#xiaofu-customer .purchase-bar {
+  flex-shrink: 0;
+  padding: 10px var(--gutter) calc(12px + var(--safe));
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border-top: 1px solid var(--line);
+}
+#xiaofu-customer .purchase-bar .primary {
+  font-size: 17px;
+}
+#xiaofu-customer .payment-note,
+#xiaofu-customer .merchant-note {
+  background: var(--tint);
+  color: var(--muted);
+  line-height: 1.75;
+  font-size: 13px;
+  padding: 12px;
+  border-radius: 6px;
+}
+#xiaofu-customer .error-banner {
+  padding: 9px 14px;
+  color: #9d381d;
+  background: #fff2ed;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+#xiaofu-customer .empty,
+#xiaofu-customer .login-empty {
+  padding: 42px 20px;
+  min-height: 48vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  color: var(--muted);
+}
+#xiaofu-customer .empty .section-title,
+#xiaofu-customer .login-empty .section-title {
+  font-size: 19px;
+  color: var(--ink);
+}
+#xiaofu-customer .empty-icon {
+  width: 69px;
+  height: 69px;
+  margin: 0 auto 12px;
+}
+#xiaofu-customer .empty .primary,
+#xiaofu-customer .login-empty .primary,
+#xiaofu-customer .empty .outline {
+  margin-top: 14px;
+}
+#xiaofu-customer .small-empty {
+  padding: 12px;
+  min-height: 0;
+  gap: 0;
+}
+#xiaofu-customer .school-band {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 9px var(--gutter);
+  background: var(--sky);
+  font-size: 17px;
+  font-weight: 650;
+}
+#xiaofu-customer .school-band .muted {
+  font-size: 12px;
+  white-space: nowrap;
+}
+#xiaofu-customer .order-photo {
+  width: 78px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 7px;
+  background: var(--tint);
+}
+@media (max-width: 350px) {
+  #xiaofu-customer .order-photo {
+    width: 62px;
+    height: 75px;
+  }
+  #xiaofu-customer .muted {
+    font-size: 13px;
+  }
+  #xiaofu-customer .size-options {
+    gap: 8px;
+  }
+  #xiaofu-customer .primary,
+  #xiaofu-customer .outline {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}

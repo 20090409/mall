@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="XiaofuApplication" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.xiaofu.server.XiaofuApplication" />
+    <module name="xiaofu-server" />
+    <option name="PROGRAM_PARAMETERS" value="--spring.config.additional-location=file:E:/lingjie-xiaofu/mall/config/local.properties" />
+    <shortenClasspath name="ARGS_FILE" />
+    <option name="VM_PARAMETERS" value="-Dfile.encoding=UTF-8 -Duser.timezone=Asia/Shanghai" />
+    <option name="WORKING_DIRECTORY" value="E:/lingjie-xiaofu/mall" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,589 @@
+/* Delivery address book */
+#xiaofu-customer .address-list {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0;
+}
+#xiaofu-customer .address-list .address-card {
+  padding: 19px 0 7px;
+  border-bottom: 1px solid var(--line);
+}
+#xiaofu-customer .address-person,
+#xiaofu-customer .address-actions,
+#xiaofu-customer .address-actions .mall-view,
+#xiaofu-customer .address-default {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#xiaofu-customer .address-person .section-title {
+  margin: 0;
+}
+#xiaofu-customer .address-phone {
+  font-size: 16px;
+  font-weight: 500;
+}
+#xiaofu-customer .address-detail {
+  display: block;
+  line-height: 1.7;
+  margin: 9px 0 6px 32px;
+}
+#xiaofu-customer .address-default .default-address-tag {
+  color: var(--primary);
+  font-weight: 600;
+}
+#xiaofu-customer .address-actions .link-button {
+  min-width: 48px;
+}
+#xiaofu-customer .address-actions .danger {
+  color: var(--price);
+}
+#xiaofu-customer .address-add {
+  order: 1;
+  margin-top: 24px;
+}
+#xiaofu-customer .address-form-card {
+  padding-top: 4px;
+}
+#xiaofu-customer .switch-field {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0 0 15px;
+}
+
+/* Sign in. Keep secondary sign-in options below the active form. */
+#xiaofu-customer .auth-page {
+  padding-bottom: calc(24px + var(--safe));
+}
+#xiaofu-customer .auth-intro {
+  padding: 25px var(--gutter);
+  background: var(--sky);
+  text-align: center;
+}
+#xiaofu-customer .auth-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+#xiaofu-customer .auth-intro .muted {
+  font-size: 15px;
+  color: #455d79;
+}
+#xiaofu-customer .auth-form-card,
+#xiaofu-customer .wechat-login-block,
+#xiaofu-customer .dev-login {
+  margin: 0 var(--gutter);
+}
+#xiaofu-customer .auth-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  margin: 12px 0 24px;
+}
+#xiaofu-customer .auth-tabs .mall-button {
+  position: relative;
+  flex: 1;
+  min-height: 54px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--muted);
+}
+#xiaofu-customer .auth-tabs .selected {
+  color: var(--primary);
+}
+#xiaofu-customer .auth-tabs .selected::before {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  width: 72px;
+  height: 3px;
+  background: var(--primary);
+  border-radius: 3px;
+}
+#xiaofu-customer .auth-page .form-field {
+  display: flex;
+  align-items: center;
+  padding: 0 10px 0 13px;
+  gap: 10px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+#xiaofu-customer .auth-page .field-label {
+  flex: none;
+  width: 54px;
+  font-size: 15px;
+  margin: 0;
+  font-weight: 500;
+}
+#xiaofu-customer .auth-page .form-field .mall-input {
+  padding: 0;
+  border: none;
+  flex: 1;
+  min-height: 50px;
+  font-size: 16px;
+}
+#xiaofu-customer .auth-field-icon {
+  width: 21px;
+  height: 21px;
+}
+#xiaofu-customer .password-toggle {
+  flex: none;
+  width: 44px;
+  margin-right: -7px;
+}
+#xiaofu-customer .auth-page .primary,
+#xiaofu-customer .wechat-button {
+  margin-top: 24px;
+  min-height: 51px;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+#xiaofu-customer .wechat-login-block {
+  margin-top: 30px;
+}
+#xiaofu-customer .login-divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  color: var(--muted);
+}
+#xiaofu-customer .login-divider::before,
+#xiaofu-customer .login-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+#xiaofu-customer .wechat-button,
+#xiaofu-customer .wechat-button[disabled] {
+  width: 100%;
+  margin-top: 15px;
+  gap: 10px;
+  border-radius: 6px;
+  color: white;
+  background: #09a755;
+  font-weight: 600;
+}
+#xiaofu-customer .wechat-button .menu-icon {
+  width: 29px;
+  height: 29px;
+}
+#xiaofu-customer .dev-login {
+  margin-top: 36px;
+  text-align: center;
+  color: var(--muted);
+}
+#xiaofu-customer .dev-login-title {
+  font-size: 13px;
+}
+#xiaofu-customer .dev-login .outline {
+  margin: 10px 0;
+  min-height: 44px;
+  font-size: 15px;
+}
+#xiaofu-customer .dev-login .muted {
+  display: block;
+  font-size: 12px;
+  line-height: 1.7;
+}
+@media (max-height: 700px) {
+  #xiaofu-customer .auth-intro {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  #xiaofu-customer .auth-tabs {
+    margin: 5px 0 16px;
+  }
+  #xiaofu-customer .auth-page .primary,
+  #xiaofu-customer .wechat-login-block,
+  #xiaofu-customer .dev-login {
+    margin-top: 18px;
+  }
+}
+@media (max-width: 350px) {
+  #xiaofu-customer .auth-page .form-field {
+    gap: 6px;
+    padding-left: 9px;
+  }
+  #xiaofu-customer .auth-page .field-label {
+    width: 48px;
+  }
+  #xiaofu-customer .auth-page .form-field .mall-input {
+    font-size: 15px;
+  }
+}
+/* Account and order shortcuts */
+#xiaofu-customer .mine-page {
+  padding: 14px var(--gutter) calc(24px + var(--safe));
+  background: linear-gradient(var(--sky) 135px, #f1f8ff 300px, white 455px);
+}
+#xiaofu-customer .profile-block {
+  justify-content: flex-start;
+  gap: 16px;
+  width: 100%;
+  padding: 6px 5px 24px;
+  text-align: left;
+}
+#xiaofu-customer .avatar,
+#xiaofu-customer .profile-avatar-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78px;
+  height: 78px;
+  flex: none;
+  overflow: hidden;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid white;
+  color: var(--primary);
+  font-size: 24px;
+  font-weight: 600;
+}
+#xiaofu-customer .avatar-photo {
+  width: 100%;
+  height: 100%;
+}
+#xiaofu-customer .profile-icon {
+  width: 42px;
+  height: 42px;
+}
+#xiaofu-customer .profile-copy {
+  flex: 1;
+}
+#xiaofu-customer .profile-copy .section-title {
+  font-size: 21px;
+  line-height: 1.45;
+  margin-bottom: 5px;
+}
+#xiaofu-customer .account-login {
+  margin-bottom: 20px;
+}
+#xiaofu-customer .menu-group {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 0 15px;
+  margin-bottom: 20px;
+}
+#xiaofu-customer .account-menu-row,
+#xiaofu-customer .menu-leading,
+#xiaofu-customer .menu-trailing,
+#xiaofu-customer .order-shortcuts {
+  display: flex;
+  align-items: center;
+}
+#xiaofu-customer .account-menu-row {
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  min-height: 56px;
+  font-size: 16px;
+  border-bottom: 1px solid var(--line);
+}
+#xiaofu-customer .account-menu-row:last-child,
+#xiaofu-customer .order-menu-title {
+  border: 0;
+}
+#xiaofu-customer .menu-leading {
+  gap: 14px;
+}
+#xiaofu-customer .menu-trailing {
+  gap: 3px;
+}
+#xiaofu-customer .order-shortcuts {
+  margin: 0 -12px 10px;
+}
+#xiaofu-customer .order-shortcuts .mall-button {
+  flex: 1;
+  min-height: 70px;
+  flex-direction: column;
+  gap: 7px;
+  color: #415671;
+  font-size: 14px;
+}
+#xiaofu-customer .shortcut-icon {
+  width: 30px;
+  height: 30px;
+}
+#xiaofu-customer .account-mode-note {
+  background: transparent;
+  padding: 0;
+  text-align: center;
+  font-size: 13px;
+}
+#xiaofu-customer .account-signout {
+  color: var(--muted);
+  margin-top: 14px;
+}
+#xiaofu-customer .profile-avatar-row,
+#xiaofu-customer .switch-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0 22px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+#xiaofu-customer .profile-avatar-img {
+  width: 86px;
+  height: 86px;
+  background: var(--tint);
+  border-color: var(--line);
+}
+#xiaofu-customer .profile-avatar-btn {
+  border-radius: 50%;
+}
+#xiaofu-customer .profile-edit-card .primary {
+  margin-top: 32px;
+}
+
+/* Help and size guide */
+#xiaofu-customer .help-page {
+  padding-top: 0;
+}
+#xiaofu-customer .help-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.8;
+  color: #42536b;
+}
+#xiaofu-customer .help-row .section-title {
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+#xiaofu-customer .size-table {
+  display: flex;
+  background: var(--sky);
+  color: var(--primary);
+  border-radius: 6px;
+  padding: 10px 0;
+  margin: 12px 0;
+}
+#xiaofu-customer .size-table .mall-text {
+  flex: 1;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+#xiaofu-customer .size-table .mall-text + .mall-text {
+  border-left: 1px solid #b1d1ef;
+}
+#xiaofu-customer .help-page .primary {
+  margin-top: 20px;
+}
+
+/* Order history, fulfillment and returns */
+#xiaofu-customer .order-filters {
+  padding: 12px var(--gutter);
+  background: var(--sky);
+}
+#xiaofu-customer .order-filters .select-control {
+  font-weight: 600;
+}
+#xiaofu-customer .order-card,
+#xiaofu-customer .aftersale-card {
+  width: 100%;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  text-align: left;
+  padding: 16px var(--gutter);
+  border-bottom: 10px solid var(--tint);
+}
+#xiaofu-customer .order-card-head,
+#xiaofu-customer .order-card-foot,
+#xiaofu-customer .order-preview,
+#xiaofu-customer .order-total,
+#xiaofu-customer .info-row,
+#xiaofu-customer .order-actions,
+#xiaofu-customer .return-summary,
+#xiaofu-customer .countdown-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+#xiaofu-customer .order-card-head {
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  font-size: 17px;
+}
+#xiaofu-customer .order-card-head .school-name {
+  font-size: 17px;
+}
+#xiaofu-customer .order-status {
+  flex: none;
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 600;
+}
+#xiaofu-customer .status-UNPAID,
+#xiaofu-customer .status-REQUESTED,
+#xiaofu-customer .order-countdown {
+  color: var(--amber);
+}
+#xiaofu-customer .status-COMPLETED,
+#xiaofu-customer .status-APPROVED,
+#xiaofu-customer .status-SHIPPED {
+  color: var(--teal);
+}
+#xiaofu-customer .status-CANCELLED,
+#xiaofu-customer .status-CLOSED {
+  color: var(--muted);
+}
+#xiaofu-customer .status-REJECTED {
+  color: var(--price);
+}
+#xiaofu-customer .order-preview {
+  padding: 16px 0;
+  line-height: 1.6;
+  font-weight: 600;
+}
+#xiaofu-customer .order-preview .muted {
+  margin-top: 7px;
+  font-weight: 400;
+}
+#xiaofu-customer .order-card-foot {
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+  font-size: 14px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+#xiaofu-customer .order-card-foot .muted {
+  font-size: 13px;
+}
+#xiaofu-customer .order-card-foot .price,
+#xiaofu-customer .return-summary .price {
+  font-size: 18px;
+}
+#xiaofu-customer .order-detail-page {
+  padding-top: 0;
+}
+#xiaofu-customer .order-state-banner,
+#xiaofu-customer .return-summary {
+  margin: 0 calc(0px - var(--gutter));
+  padding: 20px var(--gutter);
+  background: var(--sky);
+}
+#xiaofu-customer .order-state-banner {
+  position: relative;
+  padding-left: calc(var(--gutter) + 52px);
+  font-size: 14px;
+  line-height: 1.75;
+}
+#xiaofu-customer .order-state-icon {
+  position: absolute;
+  top: 22px;
+  left: var(--gutter);
+  width: 38px;
+  height: 38px;
+}
+#xiaofu-customer .order-state-banner .section-title {
+  font-size: 21px;
+  margin-bottom: 4px;
+}
+#xiaofu-customer .order-state-banner .muted {
+  font-size: 13px;
+}
+#xiaofu-customer .countdown-panel {
+  margin: 16px 0 0;
+  padding: 13px 14px;
+  color: #8c5107;
+  background: #fff7e7;
+  border-radius: 7px;
+}
+#xiaofu-customer .countdown-panel-head {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+#xiaofu-customer .countdown-panel-clock {
+  font-size: 23px;
+}
+#xiaofu-customer .countdown-panel-deadline,
+#xiaofu-customer .countdown-panel-note {
+  display: block;
+  font-size: 13px;
+}
+#xiaofu-customer .order-detail-page .address-card {
+  padding: 18px 0;
+  line-height: 1.8;
+}
+#xiaofu-customer .address-card .section-title {
+  margin-bottom: 4px;
+}
+#xiaofu-customer .order-line {
+  border-bottom: 1px solid var(--line);
+}
+#xiaofu-customer .aftersale-link {
+  width: fit-content;
+  margin: 0 0 14px auto;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+#xiaofu-customer .order-total {
+  padding: 16px 0;
+}
+#xiaofu-customer .order-info {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+#xiaofu-customer .info-row {
+  align-items: baseline;
+  font-size: 14px;
+  color: var(--muted);
+  padding: 5px 0;
+}
+#xiaofu-customer .info-row .mall-text {
+  max-width: 70%;
+  color: var(--ink);
+  text-align: right;
+}
+#xiaofu-customer .order-actions {
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+#xiaofu-customer .order-actions .primary {
+  flex: 1;
+  min-width: 148px;
+}
+#xiaofu-customer .aftersales-page {
+  padding: 0;
+}
+#xiaofu-customer .aftersale-card {
+  display: flex;
+  gap: 7px;
+}
+#xiaofu-customer .aftersale-card .section-title {
+  margin-top: 8px;
+}
+#xiaofu-customer .aftersale-card .spacer {
+  margin-top: 6px;
+}
+#xiaofu-customer .aftersale-card .link-button {
+  align-self: flex-end;
+}
+#xiaofu-customer .aftersale-form-page {
+  padding-top: 0;
+}
+#xiaofu-customer .return-summary {
+  margin-bottom: 22px;
+}
+#xiaofu-customer .return-summary .price {
+  margin-top: 6px;
+}
+@media (max-width: 350px) {
+  #xiaofu-customer .menu-group {
+    padding: 0 12px;
+  }
+  #xiaofu-customer .order-shortcuts .mall-button {
+    font-size: 13px;
+  }
+}
